@@ -1,0 +1,32 @@
+#one{
+    color: midnightblue;
+    background-color: Deepnavy;
+    border-width: 10px;
+    border-color: midnightblue;
+    border-style: solid;
+    padding: 10px;
+    margin: 30px;
+    margin-top: 70px;
+}
+
+#two{
+    color: buttercream;
+    background-color: dustblue;
+    border-width: 10px;
+    border-color: midnightblue;
+    border-style: solid;
+    padding: 10px;
+    margin: 50px;
+    margin-top: 40px;
+}
+
+span{
+    background-color: black;
+}
+
+fprm{
+    width: 400px;
+    padding: 20%;
+    form */
+      font-size: 18px;
+}
